@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="conteudo">
+        <header class="menu">
+            <h1 class="titulo-pr-h1">
+                <a class="titulo-pr" href="index.html"><strong>PlanosFLIX</strong></a>
+            </h1>
+
+            <div class="menu-div">
+                <ul class="menu-principal">
+                    <li class="menu-links">
+                        <a href="index.html" class="links-menu">Início</a>
+                    </li>
+                    <li class="menu-links">
+                        <a href="#" class="links-menu">Filmes</a>
+                    </li>
+                    <li class="menu-links">
+                        <a href="#" class="links-menu">Séries</a>
+                    </li>
+                    <li class="menu-links">
+                        <a href="#" class="links-menu">Lançamentos</a>
+                    </li>
+                    <li class="menu-links">
+                        <a href="planos.html" class="links-menu">Planos</a>
+                    </li>
+                    <li class="menu-links">
+                        <a href="login.html" class="links-menu">Entrar</a>
+                    </li>
+                    <li class="menu-links">
+                        <a href="cadastrar.html" class="links-menu">Cadastrar</a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <div class="login">
+            <div class="login-box">
+                <h1 class="catalogo-titulo">Registrar-se</h1>
+                <br>
+                <div class="login-dados">
+                    <form class="login-campo" id="loginForm ">
+
+                        <input class="login-entrada" type="text" name="name" id="name" placeholder="Nome">
+
+                        <input class="login-entrada" type="text" name="sobrenome" id="sobrenome" placeholder="Sobrenome">
+
+                        <input class="login-entrada" type="text" name="username" id="username" placeholder="Nome de Usuário">
+
+                        <input class="login-entrada" type="email" name="email" id="email" placeholder="E-Mail">
+
+                        <input class="login-entrada" type="password" name="password" id="password" placeholder="Senha">
+
+                        <input class="login-entrada" type="password" name="password" id="password" placeholder="Repetir Senha">
+
+                        <input class="butao-plano" type="submit" value="Registrar">
+                    </form>
+                    
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <h1 class="footer">
+                Feito por Jessé @2026
+            </h1>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // impede envio padrão do formulário
+
+            // pega os valores digitados
+            const usuario = document.getElementById("username").value;
+            const senha = document.getElementById("password").value;
+
+            // aqui você poderia validar ou salvar os dados
+            console.log("Usuário:", usuario);
+            console.log("Senha:", senha);
+            
+            // redireciona para a página desejada
+            window.location.href = ".index.html";
+        });
+    </script>
+</body>
+</html>
